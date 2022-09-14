@@ -156,6 +156,8 @@ $ git rebase --continue
 
 其中 `git rebase --continue` 会进入编辑页面，这也是编辑提交信息的界面，可以不用修改，直接 `:wq` 保存即可。
 
+**注意**：在执行 `git add` 之前，请务必使用 `git diff` 查看修改内容是否正确。
+
 ## 推送新代码
 
 
